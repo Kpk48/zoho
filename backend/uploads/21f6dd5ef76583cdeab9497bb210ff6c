@@ -1,0 +1,11 @@
+id,name,category,price,inStock,description
+1,Laptop Pro 14,Electronics,1299.99,true,"14-inch laptop, 16GB RAM, 512GB SSD"
+2,Wireless Mouse,Electronics,29.99,true,"Ergonomic wireless mouse"
+3,Noise Cancelling Headphones,Electronics,199.99,true,"Over-ear ANC headphones"
+4,Office Chair,Furniture,249.50,true,"Ergonomic chair with lumbar support"
+5,Standing Desk,Furniture,499.00,false,"Height adjustable standing desk"
+6,Coffee Maker,Appliances,89.00,true,"Programmable coffee maker"
+7,Blender,Appliances,59.99,false,"High-speed blender"
+8,Notebook A5,Stationery,3.49,true,"200-page ruled notebook"
+9,Backpack 20L,Accessories,54.99,true,"Water-resistant backpack"
+10,Water Bottle 1L,Accessories,19.99,true,"Insulated stainless steel bottle"
